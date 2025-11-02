@@ -1,6 +1,6 @@
 public class RegularExpressionMatching {
     public static void main(String[] args) {
-        String s = "bba";
+        String s = "ba";
         String p = ".*a*a";
         RegularExpressionMatching regularExpressionMatching = new RegularExpressionMatching();
         boolean isMatch = regularExpressionMatching.isMatch(s, p);
